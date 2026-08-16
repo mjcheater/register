@@ -1,0 +1,9 @@
+{
+    "owner": {
+        "username": "mjcheater"
+    },
+    "records": {
+        "CNAME": "selah.ns.cloudflare.com"
+        "CNAME": "jose.ns.cloudflare.com"
+    }
+}
